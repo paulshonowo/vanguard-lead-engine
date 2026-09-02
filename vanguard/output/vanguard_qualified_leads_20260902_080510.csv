@@ -1,0 +1,22 @@
+timestamp,company_name,domain,lead_score,contact_title,contact_email,contact_dork,job_title,pitch_draft
+2026-09-02T08:05:10.579466,CloudScale Health,cloudscalehealth.com,100,CTO / Head of Engineering,contact@cloudscalehealth.com,"site:linkedin.com/in (""CTO"" OR ""VP of Engineering"" OR ""Founder"") AND ""CloudScale Health""",Senior DevOps Engineer,"Subject: GCP Security & IAM Baseline for CloudScale Health's SOC 2 audit
+
+Hello CloudScale Health Engineering Team,
+
+Noticed CloudScale Health is expanding its engineering team while scaling on Google Cloud Platform—congrats on the recent growth.
+
+When scaling B2B SaaS applications toward SOC 2 readiness, fast-growing teams often accumulate invisible GCP security technical debt—such as static service account keys in CI/CD pipelines, overly broad IAM roles, or unencrypted storage buckets.
+
+I specialize in deploying automated, zero-trust GCP architecture baselines using Terraform. In a short engagement, I can implement:
+
+1. Keyless CI/CD Pipelines: Replacing static service account JSON keys with Workload Identity Federation (WIF).
+2. Preventive Org Guardrails: Terraform-enforced organization policies blocking public bucket access and unapproved external IPs.
+3. Private Network Perimeters: Dynamic VPCs, Cloud NAT, and IAP-only ingress for zero-trust compute environments.
+
+If you are currently preparing for upcoming compliance audits or hardening your cloud environment, I’d be glad to share a sample architectural framework.
+
+Best regards,
+
+Paul Shonowo
+GCP Cloud Security & Infrastructure Architect
+github.com/paulshonowo"

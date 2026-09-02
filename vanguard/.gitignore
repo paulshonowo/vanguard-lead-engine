@@ -1,0 +1,10 @@
+# Ignore local Service Account keys and credentials
+*.json
+*_key.json
+*.pem
+
+# Ignore Python bytecode and runtime artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/

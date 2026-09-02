@@ -1,0 +1,6 @@
+*.json
+*_key.json
+*.pem
+__pycache__/
+*.py[cod]
+.env
