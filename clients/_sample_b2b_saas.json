@@ -1,0 +1,22 @@
+{
+  "client_id": "sample-b2b-saas",
+  "client_name": "Sample B2B SaaS Client",
+  "status": "template",
+  "spreadsheet_id": "REPLACE_WITH_GOOGLE_SHEET_ID",
+  "raw_tab": "RAW_DATA",
+  "target_volume": 25,
+  "min_score": 60,
+  "dork_config": {
+    "domains": ["greenhouse.io", "lever.co", "ashbyhq.com", "workable.com"],
+    "include_keywords": ["\"Head of Security\"", "\"Cloud Architect\"", "\"SOC 2\""],
+    "exclude_keywords": ["intern", "unpaid", "entry level", "staffing agency"],
+    "geo_terms": ["United States", "Remote", "UK"],
+    "freshness_days": 7
+  },
+  "scoring_weights": {
+    "title_match": 35,
+    "geo_match": 20,
+    "compliance_signal": 30,
+    "fresh_post": 15
+  }
+}
